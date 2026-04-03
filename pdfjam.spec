@@ -2,7 +2,7 @@ Summary:	Utilities for join, rotate and align PDFs
 Summary(pl.UTF-8):	Narzędzia do łączenia, rotacji i wyrównywania plików PDF
 Name:		pdfjam
 Version:	2.08
-Release:	1
+Release:	2
 License:	GPL v2
 Group:		Applications/Printing
 Source0:	http://www.warwick.ac.uk/go/pdfjam/%{name}_208.tgz
